@@ -15,4 +15,6 @@ Make sure you are using a compatable version of fabric minecraft and have the co
 Install the command statitistics .jar in your .minecraft/mods folder.
 
 # Use 
-Once installed, the commands added by the mod will be available in game through both the chat window (for players with sufficient OP) and command block interface. The commands will also be available for use in the datapack language .mcfunction.
+Once installed, the commands added by the mod will be available in game through both the chat window (for players with sufficient OP) and command block interface. 
+
+The commands will also be available for use in the datapack language .mcfunction.
