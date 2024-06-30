@@ -1,5 +1,5 @@
 The mod adds the Statistics Commands which is one command the execution of which is clarified through several arguments
-# Arguments. 
+# Arguments
 The most common arguments used by the command are:
 
 ## Mood
