@@ -5,10 +5,15 @@ Someone with more paitence than me for this sort of thing could make a companion
 The project mood has six submoods: List, start, pause, stop, query, and store.
 
 `statistics project list [@p]`
+
 `statistics project start [@p] [project name]`
+
 `statistics project pause [@p] [project name | all]`
+
 `statistics project stop [@p] [project name | all]`
+
 `statisitcs project query [@p] [project name] [stat type] [stat]`
+
 `statisitcs project store [@p] [project name] [stat type] [stat] [scoreboard objective]`
 
 # List
