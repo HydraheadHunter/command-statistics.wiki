@@ -11,7 +11,7 @@ The atomic unit for is the minecraft block. These apply to the `mined` category 
 | ------------- | ------------- | ------------- |
 | Chunk Slice | 16 x 16 = 256 | `chunk_slice`, | 
 | Subchunk | 16 x 16 x 16 = 4,096 | `chunk_cube`, `subchunk` |
-| Map Layer | 16 x 16 x 8 x 8 = 16,384 | `map`, `maps |
+| Map Layer | 16 x 16 x 8 x 8 = 16,384 | `map`, `maps` |
 
 # Item stats
 The atomic unit for item stats is a single item. These apply to stats which deal with items: the `crafted`, `broken`, `used`, `picked_up`, and `dropped`.
