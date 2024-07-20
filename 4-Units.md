@@ -1,6 +1,13 @@
 This page documents all the currntly valid units.
 
-| Unit Name  | Conversion Factor | Alternate Names and Spellings |
+# Cake
+A unit that applies to the `mc.custom:mc.cake_slices_eaten` stat, and only that stat. 
+
+| Unit Name  | Conversion Factor | Command valid |
 | ------------- | ------------- | ------------- |
-| Content Cell  | Content Cell  ||
-| Content Cell  | Content Cell  | |
+| Cake  | 7 | `cake`, `cakes`|
+
+# Damage
+| Unit Name  | Conversion Factor | Command valid |
+| ------------- | ------------- | ------------- |
+| Heart | 2 | `heart`, `hearts`|
