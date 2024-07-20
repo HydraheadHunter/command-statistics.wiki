@@ -28,7 +28,7 @@ Item units start with the stack, which has no fixed conversion factor, as differ
 ## Inventory
 All units to deal with items deal in stacks of that item. Their conversion factor is further multiplied by the particular item's max_stack_size before being applied. EG, a chest of dirt has a real conversion factor `27 x 64 = 1,728 `.
 
-| Unit Name  | Stack Conversion Factor | Command Valid |
+| Unit Name  | (Stack) Conversion Factor | Command Valid |
 | ------------- | ------------- | ------------- |
 | Hopper | 5 | `hopper`, `hoppers`, `minecart_hopper`, `minecart_hoppers` |
 | Dropper | 9 | `dropper`, `dispenser`, `crafter`, `droppers`, `dispensers`, `crafters` |
@@ -36,7 +36,7 @@ All units to deal with items deal in stacks of that item. Their conversion facto
 | Player Inventory | 36 | `player_inventory`, `inventory`, `iv` |
 | Double Chest | 54 | `double_chest`, `db_ch` `DbCh` |
 | Chest full of Shulker Boxes | 27 x 27 = 729 | `shulker_chest`, `chest_of_shulkers`, `sk_ch`, `SkCh` |
-| Double Chest Full of Shulker Boxes | 27 x 54 = 1458 |  `double_shulker_chest`, `db_shulker_chest`, `double_chest_of_shulkers`, `du_sk_ch`, `DbSkCh` |
+| Double Chest Full of Shulker Boxes | 27 x 54 = 1,458 |  `double_shulker_chest`, `db_shulker_chest`, `double_chest_of_shulkers`, `du_sk_ch`, `DbSkCh` |
 
 # Entities
 There are no units relating to either entity stat category: `killed` nor `killed_by`.
@@ -79,7 +79,7 @@ And for the rest of us Americans, we have Yankee imperial. Yes, I looked up the 
 | Inch | 2.54 | `inch`, `inches`, `in`|
 | Foot | 30.48 | `foot`, `feet`, `ft`|
 | Yard | 91.44 | `yard`, `yards`, `yd`|
-| Mile | 160,934.4 | `miles`, `mile`, `mi`|
+| Mile | 160,934.40 | `miles`, `mile`, `mi`|
 
 ## Time
 The atomic unit of time is a minecraft tick, which under ideal conditions happen twenty times a second. These apply to `mc.custom` stats to do with the passage of time.
