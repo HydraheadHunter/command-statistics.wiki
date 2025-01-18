@@ -25,7 +25,7 @@ List takes no additional arguments.
 For each target, it provides feedback in the form of a list of that player's active and paused projects.
 
 ## Start
-`statistics project [mood] [@p] [project name]`
+`statistics project start [@p] [project name]`
 
 Start takes a project name an additional argument.
 
@@ -39,14 +39,14 @@ The function returns the total number of players who were not already active par
 
 
 ## Pause
-`statistics project [mood] [@p] [project name | all]`
+`statistics project pause [@p] [project name | all]`
 
 Pause takes a project name as an additional argument. Alternatively, it can also take `all` in place of a project name.
 
 Pause functions identitically to Start, execept the project's ServerStatHandler is added to a list of `inactive` StatHandlers where it can be referenced by other commands but doesnot receive updates, pausing the projects stats from incramenting.
 
 ### All
-Stop All is an alternate execution mood for the pause mood, accessed by typing `all` in place of a project name. Pause All will, for each target player, pause each active project they are participating in.
+Pause All is an alternate execution mood for the pause mood, accessed by typing `all` in place of a project name. Pause All will, for each target player, pause each active project they are participating in.
 
 Pause All returns the sum number of all projects paused across all targets. 
 
@@ -65,13 +65,13 @@ Stop All is an alternate execution mood for the stop mood, accessed by typing `a
 ## Query
 `statistics project query [@p] [stat type] [stat]`
 
-Project Query functions identically to Query, providing the requested stat value as feedback, except it reads that value from the player's project stats instead of their overall stats, and it cannot take a unit as an argument.
+Project Query functions identically to Query, providing the requested stat value as feedback, except it reads that value from the player's project stats instead of their overall stats and the unit argument have not yet been implemented.
 
 To successfully query a project, a player must be an active or inactive participant in that project. If the project was stopped for them, or the project doesn't exist, the function will fail to find the stat value. If it fails to find the stat value in this way for all players, the function returns -1.
 
 ## Store
 `statistics project store [@p] [stat type] [stat] [scoreboard objective]`
 
-Project Store functions identitcally to Store, except it reads and writes from the player's project stats instead of the player's over-all stats, and it cannot take a unit as an argument.
+Project Store functions identitcally to Store, except it reads and writes from the player's project stats instead of the player's over-all stats, and the unit argument has not yet been implemented.
 
 To successfully store from a project, a player must be an active or inactive participant in that project. If the project was stopped for them, or the project doesn't exist, the function will fail to find the stat value. If it fails to find the stat value in this way for all players, the function returns -1.
